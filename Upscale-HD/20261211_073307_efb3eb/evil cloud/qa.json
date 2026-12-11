@@ -1,0 +1,245 @@
+{
+  "passed": true,
+  "frames": [
+    {
+      "frame": 1,
+      "coverage": 0.22717881944444446,
+      "backgroundLeak": 1.9175455417066155e-05,
+      "foregroundRetention": 0.999230146408081,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 2,
+      "coverage": 0.22723958333333333,
+      "backgroundLeak": 0.0,
+      "foregroundRetention": 0.9992401003837585,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 3,
+      "coverage": 0.22753472222222224,
+      "backgroundLeak": 0.0,
+      "foregroundRetention": 0.9991106390953064,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 4,
+      "coverage": 0.2273654513888889,
+      "backgroundLeak": 1.9177661859466094e-05,
+      "foregroundRetention": 0.9993581771850586,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 5,
+      "coverage": 0.22733940972222222,
+      "backgroundLeak": 0.0,
+      "foregroundRetention": 0.9992325305938721,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 6,
+      "coverage": 0.22730034722222223,
+      "backgroundLeak": 0.0,
+      "foregroundRetention": 0.9993743300437927,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 7,
+      "coverage": 0.22695746527777777,
+      "backgroundLeak": 0.0,
+      "foregroundRetention": 0.999358594417572,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 8,
+      "coverage": 0.22703993055555555,
+      "backgroundLeak": 0.0,
+      "foregroundRetention": 0.9994188547134399,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 9,
+      "coverage": 0.2269965277777778,
+      "backgroundLeak": 1.922337562475971e-05,
+      "foregroundRetention": 0.9993821978569031,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 10,
+      "coverage": 0.2266623263888889,
+      "backgroundLeak": 0.0,
+      "foregroundRetention": 0.9993646144866943,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 11,
+      "coverage": 0.226484375,
+      "backgroundLeak": 0.0,
+      "foregroundRetention": 0.9993702173233032,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 12,
+      "coverage": 0.22631944444444443,
+      "backgroundLeak": 1.927859497599815e-05,
+      "foregroundRetention": 0.999290406703949,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 13,
+      "coverage": 0.22608072916666666,
+      "backgroundLeak": 1.9296451382590742e-05,
+      "foregroundRetention": 0.9993296265602112,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 14,
+      "coverage": 0.22625868055555556,
+      "backgroundLeak": 1.9296451382590742e-05,
+      "foregroundRetention": 0.9994202256202698,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 15,
+      "coverage": 0.22594618055555554,
+      "backgroundLeak": 0.0,
+      "foregroundRetention": 0.9994820356369019,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 16,
+      "coverage": 0.22582465277777777,
+      "backgroundLeak": 0.0,
+      "foregroundRetention": 0.999488890171051,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 17,
+      "coverage": 0.22576822916666667,
+      "backgroundLeak": 0.0,
+      "foregroundRetention": 0.999352216720581,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 18,
+      "coverage": 0.2259375,
+      "backgroundLeak": 0.0,
+      "foregroundRetention": 0.9993979334831238,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 19,
+      "coverage": 0.22600260416666668,
+      "backgroundLeak": 1.9278223318938927e-05,
+      "foregroundRetention": 0.9994417428970337,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 20,
+      "coverage": 0.2263454861111111,
+      "backgroundLeak": 0.0,
+      "foregroundRetention": 0.9994982481002808,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 21,
+      "coverage": 0.22668402777777777,
+      "backgroundLeak": 0.0,
+      "foregroundRetention": 0.999381959438324,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 22,
+      "coverage": 0.22707465277777777,
+      "backgroundLeak": 3.840540748137338e-05,
+      "foregroundRetention": 0.9993736743927002,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 23,
+      "coverage": 0.22691840277777778,
+      "backgroundLeak": 1.9211557673096134e-05,
+      "foregroundRetention": 0.9994299411773682,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 24,
+      "coverage": 0.22735243055555557,
+      "backgroundLeak": 0.0,
+      "foregroundRetention": 0.999435544013977,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 25,
+      "coverage": 0.2273654513888889,
+      "backgroundLeak": 0.0,
+      "foregroundRetention": 0.9994316697120667,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 26,
+      "coverage": 0.227578125,
+      "backgroundLeak": 0.0,
+      "foregroundRetention": 0.9993524551391602,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 27,
+      "coverage": 0.2276171875,
+      "backgroundLeak": 0.0,
+      "foregroundRetention": 0.9993641972541809,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 28,
+      "coverage": 0.22768663194444444,
+      "backgroundLeak": 0.0,
+      "foregroundRetention": 0.9993860721588135,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 29,
+      "coverage": 0.22756510416666667,
+      "backgroundLeak": 3.834355828220859e-05,
+      "foregroundRetention": 0.9994536638259888,
+      "maskMode": "hybrid",
+      "passed": true
+    },
+    {
+      "frame": 30,
+      "coverage": 0.22765625,
+      "backgroundLeak": 0.0,
+      "foregroundRetention": 0.9994164109230042,
+      "maskMode": "hybrid",
+      "passed": true
+    }
+  ]
+}
